@@ -1,0 +1,6 @@
+{
+  "name": "ASK RM Workspace",
+  "description": "An executive, premium Relationship Manager experience layer for ASK Group showcasing a future wealth management workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
